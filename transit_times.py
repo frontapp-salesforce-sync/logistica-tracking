@@ -2,8 +2,8 @@
 
 TRANSIT_DAYS = {
     "IT": 1,  # Italy
-    "FR": 2,  # France
-    "ES": 3,  # Spain
-    "DE": 3,  # Germany
+    "FR": 4,  # France
+    "ES": 4,  # Spain
+    "DE": 4,  # Germany
     "AT": 2,  # Austria
 }
